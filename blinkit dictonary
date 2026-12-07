@@ -1,0 +1,16 @@
+column_name,suggested_sql_type,description
+order_id,VARCHAR,Unique synthetic order identifier
+order_datetime,DATETIME,Order timestamp
+city,VARCHAR,Practice city; Hyderabad
+zone,VARCHAR,Practice delivery zone
+distance_km,DECIMAL,Delivery distance in kilometres
+traffic_level,VARCHAR,"Low, Medium, or High"
+weather,VARCHAR,"Clear, Rain, Cloudy, or Hot"
+restaurant_prep_minutes,INT,Restaurant preparation duration
+rider_wait_minutes,INT,Rider wait duration
+promised_delivery_minutes,INT,Promised total delivery time
+actual_delivery_minutes,INT,Actual total delivery time
+order_value_inr,DECIMAL,Synthetic order value in INR
+payment_method,VARCHAR,"UPI, Card, Cash, or Wallet"
+rider_type,VARCHAR,"Full-time, Part-time, or Contract"
+delivery_status,VARCHAR,Delivered or Cancelled
